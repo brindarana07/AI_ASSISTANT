@@ -36,7 +36,6 @@ The app is designed to feel simple and thoughtful, with a clean interface that k
 ## Project Structure
 
 
-
 AI-ASSISTANT/
 ├── backend/
 │   ├── app.py
@@ -58,7 +57,4 @@ AI-ASSISTANT/
 │   └── vite.config.js
 ├── README.md
 ├── .gitignore
-
-
-
 
