@@ -330,7 +330,7 @@ function App() {
                             : "bg-white text-[#3b5a42] hover:bg-[#e8f0e1]"
                         }`}
                       >
-                        😊 Yes — that helped
+                        Yes — that helped
                       </button>
 
                       <button
@@ -343,7 +343,7 @@ function App() {
                             : "bg-white text-[#5f5748] hover:bg-[#f2e9d8]"
                         }`}
                       >
-                        🫶 Needs a better draft
+                        Needs a better draft
                       </button>
                     </div>
                   </div>
